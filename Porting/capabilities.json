@@ -19,6 +19,6 @@
         "description": "API key, sent as a `Token` authorization header. Required unless passed in settings."
       }
     ],
-    "notes": "Deepgram speech-to-text (Nova models), real-time streaming transcription over WebSocket and Aura text-to-speech for Swift apps."
+    "notes": "Nova and Flux streaming transcription, file transcription, and Aura and Flux text-to-speech over HTTP and WebSocket."
   }
 ]

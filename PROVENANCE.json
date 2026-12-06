@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-deepgram",
-  "version": "1.3.2",
-  "releaseID": "weekly-upstream-20261129",
+  "version": "1.4.0",
+  "releaseID": "weekly-upstream-20261206",
   "source": {
-    "commit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
-    "baseCommit": "7f1e3b6e828e63edba852168f3fbc7c2152de2ef",
+    "commit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
+    "baseCommit": "dc8154cc9d43964f83fbcb91c9378b3be992c0f9",
     "workingTree": false,
-    "inputsSHA256": "7b87daacc31cbe46864627971576e9bbc663756ee41617776d89e8f269e36151"
+    "inputsSHA256": "88a3578f186faee06c0e0a35568011f2f5dc3dace80922669b8772a51934a37a"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.3.0"
+      "from": "1.9.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261129",
-      "notes": "Refresh the native request identity. Published runtime bundle differences are limited to the version stamp and package metadata. Declarations and exact test snapshots are unchanged. Reviewed npm @ai-sdk/deepgram 3.1.55 to 3.1.57. Offline validation passed with 56 owning packages, 3839 reported owning tests, 1761 compatibility tests and 55 tooling tests. The source audit records matching-release changes and retained coverage gaps. Paid provider calls were skipped.",
-      "compatibility": "Source-compatible request identity refresh."
+      "id": "weekly-upstream-20261206",
+      "notes": "Add Flux speech recognition and Aura and Flux streaming speech. Match repeated redaction and MIP opt-out on batch requests and escape warning values. Upstream evidence reviewed against @ai-sdk/deepgram 3.1.61.",
+      "compatibility": "Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.3.0 to 1.9.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-deepgram",
   "upstream": [
     {
       "name": "@ai-sdk/deepgram",
-      "reviewedVersion": "3.1.57",
+      "reviewedVersion": "3.1.61",
       "ledgerKind": "provider",
-      "evidence": "`AIProviders.deepgram`, `DeepgramTranscriptionModel`, `DeepgramSpeechModel`, `DeepgramProviderTests.swift`; 2026-11-29 delta: Docs/Archive/WeeklyUpstreamAudit20261129.json",
+      "evidence": "`AIProviders.deepgram`, `DeepgramTranscriptionModel`, `DeepgramSpeechModel`, `DeepgramProviderTests.swift`; 2026-12-06 delta: Docs/Archive/WeeklyUpstreamAudit20261206.json",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-wnHSLi7gTQckn6PI2Mjh4DffHXoChUan/SZDdntxFTQd2PhZz9rQq7VKvAhINUKrKt9/+EcfByk8XLp72crQCA==",
-      "sourceRef": "npm:@ai-sdk/deepgram@3.1.57",
-      "testRef": "0411a13df36b20bf6c67c82c1056e99d0e48257b",
+      "archiveIntegrity": "sha512-t6tORGrcQ6HQE4sZKMWz693LHGz5XBFxuQjksvKAEJ3GNrIuaFW9qRpYHJ/fSRqUNJqntqVnrJcJU2/lPJV3xA==",
+      "sourceRef": "npm:@ai-sdk/deepgram@3.1.61",
+      "testRef": "e09573d2b8cf418dc03fe5f2a70ee4278ab2a864",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "2026-11-29 examined published source, wire and declaration changes against the exact release test files. See Docs/Archive/WeeklyUpstreamAudit20261129.json for translated cases, unchanged coverage and limits."
+      "contractReview": "Reviewed the published archive and the matching-release behavior delta. The referenced audit records current translations and retained historical coverage limits."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -58,7 +58,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Porting/map.json",
-      "sha256": "ae18794b6f8722936756ad6d93777ab3254040b9701149bd33653ab713a351c2"
+      "sha256": "55de73eeec9fef3553f4f6307a92a902a747981cf936a5805640904dfb45e825"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/README.md",
@@ -66,27 +66,47 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramAudioModels.swift",
-      "sha256": "3bc3a76f7207950e82a5f9e10a95d16cfbbc456fd0cdf6f4dfcb1c43efb6b0e9"
+      "sha256": "2a5e41ce159cc539d2920ac1714b439db2803097ce81d4da5f4814a1634f990b"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramProvider.swift",
-      "sha256": "122918c65214f175b0cad2dba4ec6ce1f1eadfce347b23ba43afd5fb498306df"
+      "sha256": "dfd6466904e1d572856126f2b0bd66adbe6e71b0c3a44f72044c068053a5cfdf"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramStreamingSpeech.swift",
+      "sha256": "93f903c7b0799ba9397628df8695013682ace90b75babfbbc0f1ef12c0f4f664"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramStreamingTranscriptionModel.swift",
-      "sha256": "af58a81ec87a7c35cd06674bc14a1f6af87eb4744957228b08730d5905358c60"
+      "sha256": "15f4a81a48a8a7a34130b13a8148d6b8fc63e92670301c18e9a0acdc5b8c89d0"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramTranscriptionParsing.swift",
       "sha256": "61af90aef734ecfdec8f392ebad56bad22d35007f4643e11fd715f8e0fd80068"
     },
     {
+      "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/PublishedModelCapabilities.swift",
+      "sha256": "cbdcff1f04c3ea4f7ef0e19db03c073141edf1c904cd3e58b9623876deaadfec"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramFluxUpstreamTests.swift",
+      "sha256": "9aca5b17c389c97a187bb45e0389a03a3544cc9416919a7d64f3d3675d425c15"
+    },
+    {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramProviderTests.swift",
-      "sha256": "81793f3cc845d1922cc9b503dcea3fa5bfbff720f3b8869ead51049cc46e09df"
+      "sha256": "ef76b495f3f5c4bc58533dd4f546335d4845f177ada3321bb02ec6b61245f70e"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramSpeechOptionsUpstreamTests.swift",
+      "sha256": "034cbbef41516cf83ea4fa5016acd44c3451390fdbb8b905a3b8a8922bf9bfc4"
+    },
+    {
+      "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramSpeechStreamingUpstreamTests.swift",
+      "sha256": "e30b278d5aa33349899c18f9d9dd945e91c566e8b5930268cb86d23a2a66e2b6"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramUpstreamParityTests.swift",
-      "sha256": "3edbca7a7ef736b0dd3fb6d848485b151df0497a88daf3f28700e0529dda22e2"
+      "sha256": "839bedc9a1f900fb38546f583235fd96b2211e17c5456e96e1fab6ae62efe17c"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/FixtureDownloadTransport.swift",
@@ -102,7 +122,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/Weekly20261108DeepgramTests.swift",
-      "sha256": "f66e6b394c0a21e8fd5451a7349c71a664dca2457897c81192291be67b6e28a3"
+      "sha256": "a686302f0b7141f25967515c66f8b56771eb9b4e9b70971d4225df6d87e3da2a"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/Weekly20261108ProviderSelectorCompatibilityTests.swift",
