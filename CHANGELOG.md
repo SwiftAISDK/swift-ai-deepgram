@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.4.0
+## 1.5.0
 
-- Add Flux speech recognition and Aura and Flux streaming speech. Match repeated redaction and MIP opt-out on batch requests and escape warning values. Upstream evidence reviewed against @ai-sdk/deepgram 3.1.61.
-  Compatibility: Additive Swift interfaces and model capabilities with a compatible dependency range. Minimums increase for swift-ai-core 1.3.0 to 1.9.0.
+- Expose transcription intelligence, entity and speaker metadata, response warnings, repeated keyterms, usage redaction and repeated speech tags.
+  Compatibility: Audio usage stays in seconds. Feature token counts live in provider metadata. Only final Nova parts carry per-channel speaker and entity data. Flux warns on entity detection.

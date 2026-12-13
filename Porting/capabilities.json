@@ -19,6 +19,6 @@
         "description": "API key, sent as a `Token` authorization header. Required unless passed in settings."
       }
     ],
-    "notes": "Nova and Flux streaming transcription, file transcription, and Aura and Flux text-to-speech over HTTP and WebSocket."
+    "notes": "Batch transcription with audio intelligence and per-channel speakers, Nova and Flux streaming transcription, and Aura and Flux speech over HTTP and WebSocket."
   }
 ]

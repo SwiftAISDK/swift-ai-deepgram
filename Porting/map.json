@@ -32,6 +32,7 @@
     ],
     "tests": [
       "Tests/SwiftAIDeepgramTests/DeepgramFluxUpstreamTests.swift",
+      "Tests/SwiftAIDeepgramTests/DeepgramIntelligenceTests.swift",
       "Tests/SwiftAIDeepgramTests/DeepgramProviderTests.swift",
       "Tests/SwiftAIDeepgramTests/DeepgramSpeechOptionsUpstreamTests.swift",
       "Tests/SwiftAIDeepgramTests/DeepgramSpeechStreamingUpstreamTests.swift",
@@ -42,7 +43,10 @@
       "Tests/SwiftAIDeepgramTests/Weekly20261108DeepgramTests.swift",
       "Tests/SwiftAIDeepgramTests/Weekly20261108ProviderSelectorCompatibilityTests.swift"
     ],
-    "resources": []
+    "resources": [
+      "Tests/SwiftAIDeepgramTests/Fixtures/deepgram-intelligence.json",
+      "Tests/SwiftAIDeepgramTests/Fixtures/deepgram-transcription.json"
+    ]
   },
   "differences": [
     {
