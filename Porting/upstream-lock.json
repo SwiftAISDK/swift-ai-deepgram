@@ -3,20 +3,20 @@
   "packages": [
     {
       "name": "@ai-sdk/deepgram",
-      "reviewedVersion": "3.1.66",
+      "reviewedVersion": "3.1.73",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-deepgram/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-deepgram/Porting/map.json and the package test suite. Matching-release comparison for 3.1.66 to 3.1.73.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-ASjBfUx4MWjcXviNIDY1kHVh+vzddQJgDMbIx1hz65zWhr/DgqBrCECB8Jy6oA4qAP1nvMfodXdnFk0PNE7cvA==",
-      "sourceRef": "npm:@ai-sdk/deepgram@3.1.66",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-QeScMe3vNc0u8DuwMd3RlCVaDTAd0KrcfuE+Km+gDpkwDVfvyKvW/IU7C3K0Ksr/S/HfzgZ2iviRzj+gjTfVaw==",
+      "sourceRef": "npm:@ai-sdk/deepgram@3.1.73",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Expose transcription intelligence, entity and speaker metadata, response warnings, repeated keyterms, usage redaction and repeated speech tags. Audio usage stays in seconds. Feature token counts live in provider metadata. Only final Nova parts carry per-channel speaker and entity data. Flux warns on entity detection."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ]
 }

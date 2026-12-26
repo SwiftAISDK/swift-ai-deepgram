@@ -1,45 +1,45 @@
 {
   "schemaVersion": 1,
   "package": "swift-ai-deepgram",
-  "version": "1.5.0",
-  "releaseID": "weekly-upstream-20261213",
+  "version": "1.5.1",
+  "releaseID": "weekly-upstream-20261226",
   "source": {
-    "commit": "3952c6803df060bf4bbf729b0908717f1228a11b",
-    "baseCommit": "3952c6803df060bf4bbf729b0908717f1228a11b",
+    "commit": "de4bb67254b318779294899983b4e5a98763f260",
+    "baseCommit": "de4bb67254b318779294899983b4e5a98763f260",
     "workingTree": false,
-    "inputsSHA256": "f7b6b85f01b82b790b836c46ecfdfcb546ac740f0ac3cef007baba4143dfd606"
+    "inputsSHA256": "424cac97e85355c293be45c1bcdd3ef6a08b370de9a384694957c29e7a03ae53"
   },
   "dependencies": [
     {
       "package": "swift-ai-core",
-      "from": "1.9.0"
+      "from": "2.0.0"
     }
   ],
   "changes": [
     {
-      "id": "weekly-upstream-20261213",
-      "notes": "Expose transcription intelligence, entity and speaker metadata, response warnings, repeated keyterms, usage redaction and repeated speech tags.",
-      "compatibility": "Audio usage stays in seconds. Feature token counts live in provider metadata. Only final Nova parts carry per-channel speaker and entity data. Flux warns on entity detection."
+      "id": "weekly-upstream-20261226",
+      "notes": "Refresh @ai-sdk/deepgram request identification.",
+      "compatibility": "Retain the existing Swift model interfaces. Requires SwiftAI core 2.0.0."
     }
   ],
   "canonicalDirectory": "Packages/swift-ai-deepgram",
   "upstream": [
     {
       "name": "@ai-sdk/deepgram",
-      "reviewedVersion": "3.1.66",
+      "reviewedVersion": "3.1.73",
       "ledgerKind": "provider",
-      "evidence": "Packages/swift-ai-deepgram/Porting/upstream-tests.json and Docs/Archive/WeeklyUpstreamAudit20261213.json",
+      "evidence": "Packages/swift-ai-deepgram/Porting/map.json and the package test suite. Matching-release comparison for 3.1.66 to 3.1.73.",
       "reviewStatus": "imported-reviewed-with-gaps",
-      "archiveIntegrity": "sha512-ASjBfUx4MWjcXviNIDY1kHVh+vzddQJgDMbIx1hz65zWhr/DgqBrCECB8Jy6oA4qAP1nvMfodXdnFk0PNE7cvA==",
-      "sourceRef": "npm:@ai-sdk/deepgram@3.1.66",
-      "testRef": "2c6308e770ace7cbce9d83e953e123571b5119ba",
+      "archiveIntegrity": "sha512-QeScMe3vNc0u8DuwMd3RlCVaDTAd0KrcfuE+Km+gDpkwDVfvyKvW/IU7C3K0Ksr/S/HfzgZ2iviRzj+gjTfVaw==",
+      "sourceRef": "npm:@ai-sdk/deepgram@3.1.73",
+      "testRef": "a57710c493348f2f5f67140938910ea2d23fbfee",
       "testRefRelationship": "matching-release",
       "contractFamilies": [
         "ProviderV4",
         "SpeechModelV4",
         "TranscriptionModelV4"
       ],
-      "contractReview": "Expose transcription intelligence, entity and speaker metadata, response warnings, repeated keyterms, usage redaction and repeated speech tags. Audio usage stays in seconds. Feature token counts live in provider metadata. Only final Nova parts carry per-channel speaker and entity data. Flux warns on entity detection."
+      "contractReview": "The published runtime matches after normalizing the version, whitespace and comments. Refresh the request identity. TypeScript model option inference is specific to the upstream API."
     }
   ],
   "note": "Independent port. Imported test refs and contract review gaps retain their original status; export is not new upstream parity proof.",
@@ -74,7 +74,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramProvider.swift",
-      "sha256": "7c3d58f6b88acd9e04fd6ce37e9853621147af5daa8e4b93faa154d1a1f69739"
+      "sha256": "70e9154ac1029993563c3ff0081925cd8f025f0b9f807a5ac415285e9db27153"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Sources/SwiftAIDeepgram/DeepgramStreamingSpeech.swift",
@@ -102,7 +102,7 @@
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramProviderTests.swift",
-      "sha256": "607e1e0b845eb482415f494369609389ffd0d577443347018b2c881cdd2b0c80"
+      "sha256": "691fa94df08e18a399844b465f6c75a86fffb8032c8d76309ad49ac30469567b"
     },
     {
       "canonicalPath": "Packages/swift-ai-deepgram/Tests/SwiftAIDeepgramTests/DeepgramSpeechOptionsUpstreamTests.swift",
